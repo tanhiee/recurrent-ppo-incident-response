@@ -1,0 +1,74 @@
+{
+  "experiment": "A5_beta_crossover",
+  "log_file": "A5_beta_86348.log",
+  "evaluation_protocol": "deterministic, 50 episodes per seed",
+  "agent": "rppo",
+  "by_beta": {
+    "0.50": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "per_seed_means": [
+        -5729.8,
+        3061.74,
+        2763.69,
+        2306.24,
+        3164.09,
+        3063.06,
+        3229.66
+      ],
+      "all_7_seeds_mean": 1694.1,
+      "all_7_seeds_sd": 3281.42,
+      "all_7_seeds_median": 3061.74,
+      "converged_6_seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "converged_6_seeds_mean": 2931.41,
+      "converged_6_seeds_sd": 328.88,
+      "converged_6_seeds_median": 3062.4,
+      "playbook_published_mean": 2177.08,
+      "playbook_k2_mean": 2432.18,
+      "rppo_wins_vs_published": "6/7",
+      "rppo_wins_vs_k2": "5/7 (6/6 on converged seeds 1..2,4..6)"
+    },
+    "0.60": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "per_seed_means": [
+        2717.01,
+        3354.86,
+        3438.94,
+        3248.22,
+        3336.97,
+        2585.06,
+        2038.7
+      ],
+      "n_seeds": 7,
+      "mean": 2959.97,
+      "sd": 515.42,
+      "median": 3248.22,
+      "playbook_published_mean": -264.69,
+      "playbook_k2_mean": 2263.97,
+      "rppo_wins_vs_published": "7/7",
+      "rppo_wins_vs_k2": "6/7"
+    }
+  }
+}

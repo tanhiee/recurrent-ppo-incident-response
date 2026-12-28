@@ -1,0 +1,110 @@
+{
+  "N6": {
+    "playbook": {
+      "mannwhitney_U": 100.0,
+      "p_exact_one_sided": 5.412544112234515e-06,
+      "p_exact_two_sided": 1.082508822446903e-05,
+      "p_asymptotic_one_sided": 9.133589555477501e-05,
+      "abs_diff": 1404.6735307148842,
+      "abs_diff_ci95": [
+        729.4597288903882,
+        2474.1034396913738
+      ],
+      "p_mannwhitney_one_sided": 5.412544112234515e-06,
+      "p_permutation_two_sided": 9.99990000099999e-06,
+      "cliffs_delta": 1.0,
+      "rank_biserial": 1.0,
+      "common_language_effect_size": 1.0,
+      "p_wilcoxon_paired_one_sided": 0.0009765625
+    },
+    "mlpppo": {
+      "mannwhitney_U": 90.0,
+      "p_exact_one_sided": 0.0007523436316005976,
+      "p_exact_two_sided": 0.0015046872632011952,
+      "p_asymptotic_one_sided": 0.0014136360455584039,
+      "abs_diff": 1150.8295938031101,
+      "abs_diff_ci95": [
+        364.1585419782386,
+        2271.673714166816
+      ],
+      "p_mannwhitney_one_sided": 0.0007523436316005976,
+      "p_permutation_two_sided": 0.003949960500394996,
+      "cliffs_delta": 0.8,
+      "rank_biserial": 0.8,
+      "common_language_effect_size": 0.9,
+      "p_wilcoxon_paired_one_sided": 0.0244140625
+    }
+  },
+  "N16": {
+    "playbook": {
+      "mannwhitney_U": 100.0,
+      "p_exact_one_sided": 5.412544112234515e-06,
+      "p_exact_two_sided": 1.082508822446903e-05,
+      "p_asymptotic_one_sided": 9.133589555477501e-05,
+      "abs_diff": 2408.284173113736,
+      "abs_diff_ci95": [
+        1656.296362513533,
+        3248.0567696919334
+      ],
+      "p_mannwhitney_one_sided": 5.412544112234515e-06,
+      "p_permutation_two_sided": 2.999970000299997e-05,
+      "cliffs_delta": 1.0,
+      "rank_biserial": 1.0,
+      "common_language_effect_size": 1.0,
+      "p_wilcoxon_paired_one_sided": 0.0009765625
+    },
+    "mlpppo": {
+      "mannwhitney_U": 100.0,
+      "p_exact_one_sided": 5.412544112234515e-06,
+      "p_exact_two_sided": 1.082508822446903e-05,
+      "p_asymptotic_one_sided": 9.133589555477501e-05,
+      "abs_diff": 2185.562583139036,
+      "abs_diff_ci95": [
+        1434.917288167538,
+        3016.9526277746536
+      ],
+      "p_mannwhitney_one_sided": 5.412544112234515e-06,
+      "p_permutation_two_sided": 9.99990000099999e-06,
+      "cliffs_delta": 1.0,
+      "rank_biserial": 1.0,
+      "common_language_effect_size": 1.0,
+      "p_wilcoxon_paired_one_sided": 0.0009765625
+    }
+  },
+  "N24": {
+    "playbook": {
+      "mannwhitney_U": 100.0,
+      "p_exact_one_sided": 5.412544112234515e-06,
+      "p_exact_two_sided": 1.082508822446903e-05,
+      "p_asymptotic_one_sided": 9.133589555477501e-05,
+      "abs_diff": 11710.607120585792,
+      "abs_diff_ci95": [
+        5248.55890416436,
+        19934.84063403367
+      ],
+      "p_mannwhitney_one_sided": 5.412544112234515e-06,
+      "p_permutation_two_sided": 9.99990000099999e-06,
+      "cliffs_delta": 1.0,
+      "rank_biserial": 1.0,
+      "common_language_effect_size": 1.0,
+      "p_wilcoxon_paired_one_sided": 0.0009765625
+    },
+    "mlpppo": {
+      "mannwhitney_U": 100.0,
+      "p_exact_one_sided": 5.412544112234515e-06,
+      "p_exact_two_sided": 1.082508822446903e-05,
+      "p_asymptotic_one_sided": 9.133589555477501e-05,
+      "abs_diff": 10634.125163982808,
+      "abs_diff_ci95": [
+        4138.953687457241,
+        18756.26230074671
+      ],
+      "p_mannwhitney_one_sided": 5.412544112234515e-06,
+      "p_permutation_two_sided": 9.99990000099999e-06,
+      "cliffs_delta": 1.0,
+      "rank_biserial": 1.0,
+      "common_language_effect_size": 1.0,
+      "p_wilcoxon_paired_one_sided": 0.0009765625
+    }
+  }
+}

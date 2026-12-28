@@ -1,0 +1,24 @@
+{
+  "experiment": "A2 deterministic evaluation anchor, seed 0 only",
+  "command": "run.py evaluate --agent {a} --seed 0 --p-omit 0.3 --episodes 50",
+  "protocol": "predict(deterministic=True), 50 episodes, p_omit=0.30, p_FP=0.15, N=6 unmasked",
+  "note": "Single seed. Anchors the final-training-ep_rew_mean metric of pomit_indistribution_retrain.json to a deterministic evaluation; it is not a 10-seed benchmark.",
+  "n_seeds": 1,
+  "mlpppo": {
+    "mean": 4571.42,
+    "sd": 280.18,
+    "train_ep_rew_mean_seed0": 4150.0
+  },
+  "rppo": {
+    "mean": 2386.21,
+    "sd": 654.93,
+    "train_ep_rew_mean_seed0": 2270.0
+  },
+  "playbook": {
+    "mean": 4267.36,
+    "sd": 280.08,
+    "train_ep_rew_mean_seed0": null
+  },
+  "mlpppo_over_rppo_deficit_pct": 47.8,
+  "training_metric_deficit_pct": 45.04
+}

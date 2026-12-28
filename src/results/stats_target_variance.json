@@ -1,0 +1,20 @@
+{
+  "Probe-A MSE": {
+    "start": 0.005645963549613953,
+    "end": 0.012950212042778731,
+    "pct_change": 129.3711592180614,
+    "n_negative_slopes": 0,
+    "n_seeds": 10,
+    "wilcoxon_W": 0.0,
+    "wilcoxon_p": 0.001953125
+  },
+  "implied target variance": {
+    "start": 0.04605756140540656,
+    "end": 0.0409616202820163,
+    "pct_change": -11.064287747531633,
+    "n_negative_slopes": 5,
+    "n_seeds": 10,
+    "wilcoxon_W": 26.0,
+    "wilcoxon_p": 0.921875
+  }
+}

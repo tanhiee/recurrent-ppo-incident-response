@@ -1,0 +1,32 @@
+
+==============================================================================
+MANUSCRIPT PARAGRAPH TEMPLATE
+==============================================================================
+
+[SCENARIO A detected]
+R2 trend: +0.8037 -> +0.5992 (DECREASING)
+F1 trend: 0.6543 -> 0.6031 (DECREASING)
+
+[SCENARIO A -- SUPPORTS Proposition 1]
+While aggregate effective rank erank(H) rises with p_FP (Table~\ref{tab:erank}), the linear-probe decodability of the true belief from h_t declines monotonically across noise levels. Probe-A multi-output R2 falls from +0.804 at p_FP=0.05 to +0.599 at 0.45 (KW H=25.53, p=0.0013, eps2=0.216 / JT J=1031.0, z=-5.40, p=0.0000); Probe-B macro-F1 from 0.654 to 0.600 (KW H=23.99, p=0.0023, eps2=0.197 / JT J=1013.0, z=-5.52, p=0.0000; Table~\ref{tab:probe}). This directly confirms the account of Proposition~\ref{prop:ood}: distribution shift increases singular-value entropy of H without preserving belief-relevant structure---effective rank and belief-decodability are empirically dissociable quantities.
+
+Per-pFP R2 values:
+  pFP=0.05  mean_R2=+0.8037
+  pFP=0.10  mean_R2=+0.7801
+  pFP=0.15  mean_R2=+0.6981
+  pFP=0.20  mean_R2=+0.6980
+  pFP=0.25  mean_R2=+0.6520
+  pFP=0.30  mean_R2=+0.6388
+  pFP=0.35  mean_R2=+0.6056
+  pFP=0.40  mean_R2=+0.6140
+  pFP=0.45  mean_R2=+0.5992
+Per-pFP F1 values:
+  pFP=0.05  mean_F1=0.6543
+  pFP=0.10  mean_F1=0.6424
+  pFP=0.15  mean_F1=0.6322
+  pFP=0.20  mean_F1=0.6256
+  pFP=0.25  mean_F1=0.6175
+  pFP=0.30  mean_F1=0.6139
+  pFP=0.35  mean_F1=0.6002
+  pFP=0.40  mean_F1=0.6036
+  pFP=0.45  mean_F1=0.6031

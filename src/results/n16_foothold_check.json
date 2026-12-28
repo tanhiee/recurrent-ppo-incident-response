@@ -1,0 +1,20 @@
+{
+ "policy": "StaticPlaybookAgent",
+ "episodes": 50,
+ "N16": {
+  "episodes_with_foothold": 50,
+  "first_step_median": 11.5,
+  "first_step_iqr": [
+   6.25,
+   20.25
+  ]
+ },
+ "N24": {
+  "episodes_with_foothold": 50,
+  "first_step_median": 8.5,
+  "first_step_iqr": [
+   5.0,
+   11.75
+  ]
+ }
+}

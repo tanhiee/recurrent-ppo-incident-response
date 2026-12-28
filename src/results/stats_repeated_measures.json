@@ -1,0 +1,74 @@
+{
+  "Probe-A R2": {
+    "n_seeds": 10,
+    "n_levels": 9,
+    "slope_mean": -0.5201842387517297,
+    "slope_median": -0.5772151980135178,
+    "n_negative_slopes": 10,
+    "wilcoxon_W": 0.0,
+    "wilcoxon_p": 0.001953125,
+    "pages_L": 1751.0,
+    "pages_z": -22.3159584154479,
+    "pages_p": 2.5864047605788403e-110
+  },
+  "Probe-A MSE": {
+    "n_seeds": 10,
+    "n_levels": 9,
+    "slope_mean": 0.017708810263623788,
+    "slope_median": 0.016817045475666717,
+    "n_negative_slopes": 0,
+    "wilcoxon_W": 0.0,
+    "wilcoxon_p": 0.001953125,
+    "pages_L": 2784.0,
+    "pages_z": 23.88120599969775,
+    "pages_p": 4.802289432242635e-126
+  },
+  "Probe-B macro-F1": {
+    "n_seeds": 10,
+    "n_levels": 9,
+    "slope_mean": -0.13227733040646367,
+    "slope_median": -0.1807001978898112,
+    "n_negative_slopes": 8,
+    "wilcoxon_W": 3.0,
+    "wilcoxon_p": 0.009765625,
+    "pages_L": 1906.0,
+    "pages_z": -15.384147685198553,
+    "pages_p": 2.0911192306854933e-53
+  },
+  "Probe-B accuracy": {
+    "n_seeds": 10,
+    "n_levels": 9,
+    "slope_mean": -0.23728395061728466,
+    "slope_median": -0.24447873799725678,
+    "n_negative_slopes": 8,
+    "wilcoxon_W": 3.0,
+    "wilcoxon_p": 0.009765625,
+    "pages_L": 1863.0,
+    "pages_z": -17.30716614584837,
+    "pages_p": 4.153611408818503e-67
+  },
+  "effective rank": {
+    "n_seeds": 10,
+    "n_levels": 9,
+    "slope_mean": 8.019760733333321,
+    "slope_median": 8.574802166666654,
+    "n_negative_slopes": 0,
+    "wilcoxon_W": 0.0,
+    "wilcoxon_p": 0.001953125,
+    "pages_L": 2821.0,
+    "pages_z": 25.535896303047597,
+    "pages_p": 7.876228432907069e-144
+  },
+  "omission gap (RPPO - playbook)": {
+    "n_seeds": 10,
+    "n_levels": 6,
+    "slope_mean": -5778.198139702128,
+    "slope_median": -2815.1555620779086,
+    "n_negative_slopes": 8,
+    "wilcoxon_W": 3.0,
+    "wilcoxon_p": 0.009765625,
+    "pages_L": 624.0,
+    "pages_z": -10.986150836579736,
+    "pages_p": 4.455237454190369e-28
+  }
+}

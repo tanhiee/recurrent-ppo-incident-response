@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" font-family="Helvetica,Arial,sans-serif"><title>Incident response as a POMDP</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="1000" height="390" fill="#fff"/>
+<rect x="20" y="30" width="605" height="325" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><text x="36" y="56" font-size="15" font-weight="700" fill="#334155">SchoolIRSEnv (Gymnasium, partially observable)</text>
+<rect x="40" y="80" width="250" height="80" rx="8" fill="#fde8e6" stroke="#b3412f" stroke-width="1.5"/>
+<text x="165.0" y="106.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Attacker</text>
+<text x="165.0" y="126.0" text-anchor="middle" font-size="13.5" fill="#334155">spread p = 0.35</text>
+<text x="165.0" y="144.0" text-anchor="middle" font-size="13.5" fill="#334155">re-entry p = 0.10</text>
+<rect x="40" y="240" width="250" height="90" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="165.0" y="271.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">6 hosts, 3 subnets</text>
+<text x="165.0" y="291.0" text-anchor="middle" font-size="13.5" fill="#334155">Admin / Student / Server</text>
+<text x="165.0" y="309.0" text-anchor="middle" font-size="13.5" fill="#334155">downtime after restore</text>
+<rect x="375" y="240" width="230" height="90" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="490.0" y="271.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Noisy SIEM alerts</text>
+<text x="490.0" y="291.0" text-anchor="middle" font-size="13.5" fill="#334155">false positives, omissions,</text>
+<text x="490.0" y="309.0" text-anchor="middle" font-size="13.5" fill="#334155">unreliable investigation</text>
+<rect x="700" y="240" width="260" height="90" rx="8" fill="#e0ecff" stroke="#2f5fb3" stroke-width="1.5"/>
+<text x="830.0" y="271.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Defender policy</text>
+<text x="830.0" y="291.0" text-anchor="middle" font-size="13.5" fill="#334155">Recurrent PPO, MLP-PPO</text>
+<text x="830.0" y="309.0" text-anchor="middle" font-size="13.5" fill="#334155">or static playbook</text>
+<rect x="700" y="80" width="260" height="80" rx="8" fill="#e2f5ea" stroke="#2b7a4b" stroke-width="1.5"/>
+<text x="830.0" y="106.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Action per host</text>
+<text x="830.0" y="126.0" text-anchor="middle" font-size="13.5" fill="#334155">Do nothing / Investigate /</text>
+<text x="830.0" y="144.0" text-anchor="middle" font-size="13.5" fill="#334155">Restore</text>
+<path d="M165 160V238" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M290 285H373" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M605 285H698" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="651" y="276" text-anchor="middle" font-size="13" fill="#334155">observe</text>
+<path d="M830 240V162" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M700 120H330V262H292" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="515" y="111" text-anchor="middle" font-size="13" fill="#334155">act on hosts</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "C_1": 1.0,
+  "C_2": 1.0,
+  "C_3": 0.35,
+  "sum_host_weights": 26.0,
+  "n_hosts": 6,
+  "compromise_age_cap": 20,
+  "R_max_negative_branch": 1045.5479200057587,
+  "R_max_positive_branch": 26.5,
+  "R_max": 1045.5479200057587,
+  "gamma": 0.99,
+  "lemma1_prefactor": 20701848.816113982,
+  "episodes": 30,
+  "max_abs_reward_playbook": 27.5,
+  "max_abs_reward_random": 510.2876571637922,
+  "R_max_tightness_vs_random": 2.0489382906437
+}

@@ -1,0 +1,125 @@
+{
+  "experiment": "A2 - In-Distribution Retraining at p_omit = 0.30",
+  "protocol": "Both agents trained directly at p_omit = 0.30, p_FP = 0.15 for 500,000 steps per seed",
+  "completed_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "n_seeds": 7,
+  "mlpppo": {
+    "per_seed_returns": [
+      4150.0,
+      4130.0,
+      4210.0,
+      4190.0,
+      4080.0,
+      3540.0,
+      3760.0
+    ],
+    "mean": 4008.57,
+    "sd": 256.48,
+    "median": 4130.0,
+    "iqr": 250.0
+  },
+  "rppo": {
+    "per_seed_returns": [
+      2270.0,
+      1840.0,
+      2490.0,
+      2660.0,
+      1110.0,
+      1330.0,
+      3440.0
+    ],
+    "mean": 2162.86,
+    "sd": 806.61,
+    "median": 2270.0,
+    "iqr": 990.0
+  },
+  "statistical_tests": {
+    "pairwise_difference": [
+      1880.0,
+      2290.0,
+      1720.0,
+      1530.0,
+      2970.0,
+      2210.0,
+      320.0
+    ],
+    "wilcoxon_signed_rank": {
+      "positive_seeds": "7/7",
+      "statistic": 28.0,
+      "p_value": 0.0078
+    },
+    "paired_t_test": {
+      "t_statistic": 5.952,
+      "p_value": 0.0005
+    },
+    "median_deficit_pct": 45.04,
+    "mean_deficit_pct": 46.04
+  },
+  "conclusion": "Recurrent memory fails to compensate for alert omission even when trained in-distribution at p_omit = 0.30. MLP-PPO outperforms Recurrent PPO across 100% of seeds (7/7, p = 0.0078), demonstrating that the optimization tax is structural rather than an out-of-distribution evaluation artifact.",
+  "deterministic_50ep_eval_seeds_0_to_6": {
+    "protocol": "50 deterministic episodes per seed at p_omit=0.30, p_FP=0.15, beta=0.0",
+    "mlpppo": {
+      "per_seed_means": [
+        4571.42,
+        4444.48,
+        4210.12,
+        4405.82,
+        4576.02,
+        4460.73,
+        4179.56
+      ],
+      "mean": 4406.88,
+      "sd": 158.31,
+      "median": 4444.48,
+      "iqr": 197.62
+    },
+    "rppo": {
+      "per_seed_means": [
+        2386.21,
+        2354.99,
+        3263.3,
+        3899.07,
+        -2410.42,
+        1664.84,
+        4060.49
+      ],
+      "mean": 2174.07,
+      "sd": 2201.31,
+      "median": 2386.21,
+      "iqr": 1573.74
+    },
+    "playbook": {
+      "per_seed_means": [
+        4268.12,
+        4288.24,
+        4344.52,
+        4264.04,
+        4306.49,
+        4338.39,
+        4276.22
+      ],
+      "mean": 4298.0,
+      "sd": 32.89,
+      "median": 4288.24,
+      "iqr": 55.2
+    },
+    "mlpppo_vs_rppo": {
+      "positive_seeds": "7/7",
+      "wilcoxon_W": 28.0,
+      "p_one_sided": 0.0078125,
+      "p_two_sided": 0.015625,
+      "mann_whitney_U": 49.0,
+      "mann_whitney_p_one_sided": 0.000291,
+      "mann_whitney_p_two_sided": 0.000583,
+      "cliffs_delta": 1.0
+    }
+  }
+}

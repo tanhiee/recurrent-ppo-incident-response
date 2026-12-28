@@ -1,0 +1,15 @@
+# Pinned dependency set for reproducible runs.
+# These versions are a known-compatible reference pin. To guarantee bitwise
+# reproducibility of the reported numbers, record the EXACT versions used in the
+# run that produced them (e.g. via `pip freeze > environment.lock.txt`) and
+# report the Python and CUDA versions in the manuscript.
+
+stable-baselines3==2.3.2
+sb3-contrib==2.3.0
+gymnasium==0.29.1
+torch==2.2.2
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+scipy==1.13.1            # Mann-Whitney U, Kruskal-Wallis, bootstrap CIs
+tensorboard==2.16.2

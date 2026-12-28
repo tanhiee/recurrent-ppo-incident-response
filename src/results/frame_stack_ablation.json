@@ -1,0 +1,235 @@
+{
+  "experiment": "A3 - Observation Frame-Stacking Ablation (Memory Without Recurrence)",
+  "protocol": "FlatFrameStack with k in {2, 4} evaluated across 9 seeds (500,000 steps per seed, N=6)",
+  "completed_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "n_seeds": 9,
+  "rppo_training_rollout_baseline": {
+    "source_log": "logs/train_10seeds_76146.log",
+    "metric": "final ep_rew_mean before Saved model at 500,224 steps",
+    "per_seed_returns_0_to_8": [
+      1480.0,
+      3020.0,
+      3700.0,
+      3390.0,
+      2330.0,
+      1690.0,
+      3240.0,
+      2940.0,
+      3270.0
+    ],
+    "per_seed_returns_0_to_9": [
+      1480.0,
+      3020.0,
+      3700.0,
+      3390.0,
+      2330.0,
+      1690.0,
+      3240.0,
+      2940.0,
+      3270.0,
+      -1160.0
+    ],
+    "mean": 2784.44,
+    "sd": 777.32,
+    "median": 3020.0,
+    "iqr": 940.0
+  },
+  "stack_k2": {
+    "source_log": "logs/A3_stack_85330.log",
+    "per_seed_returns": [
+      4190.0,
+      4390.0,
+      4280.0,
+      4390.0,
+      4300.0,
+      4310.0,
+      4280.0,
+      4280.0,
+      4220.0
+    ],
+    "mean": 4293.33,
+    "sd": 66.71,
+    "median": 4280.0,
+    "iqr": 30.0,
+    "deterministic_50ep_eval": {
+      "checkpoints": "models/mlpppo_stack2_seed{0..8}.zip",
+      "per_seed_means": [
+        4393.79,
+        4670.0,
+        4436.67,
+        4534.53,
+        4403.92,
+        4600.11,
+        4638.35,
+        4509.61,
+        4678.54
+      ],
+      "mean_of_seed_means": 4540.61,
+      "sd_across_seed_means": 112.31,
+      "seed_median": 4534.53,
+      "seed_iqr": 201.68,
+      "pooled_median": 4647.44,
+      "pooled_iqr": 290.9,
+      "pooled_mean": 4540.61,
+      "pooled_sd": 476.18,
+      "wasted_per_ep": 0.82
+    }
+  },
+  "stack_k4": {
+    "source_log": "logs/A3_stack_85330.log",
+    "per_seed_returns": [
+      4240.0,
+      4130.0,
+      4100.0,
+      4170.0,
+      4160.0,
+      4110.0,
+      4270.0,
+      4010.0,
+      4120.0
+    ],
+    "mean": 4145.56,
+    "sd": 77.32,
+    "median": 4130.0,
+    "iqr": 60.0,
+    "deterministic_50ep_eval": {
+      "checkpoints": "models/mlpppo_stack4_seed{0..8}.zip",
+      "per_seed_means": [
+        4647.44,
+        4499.55,
+        4436.12,
+        4473.55,
+        4221.43,
+        4372.52,
+        4620.89,
+        4443.55,
+        4486.74
+      ],
+      "mean_of_seed_means": 4466.86,
+      "sd_across_seed_means": 126.72,
+      "seed_median": 4473.55,
+      "seed_iqr": 63.43,
+      "pooled_median": 4534.73,
+      "pooled_iqr": 391.01,
+      "pooled_mean": 4466.86,
+      "pooled_sd": 363.85,
+      "wasted_per_ep": 1.83
+    }
+  },
+  "rppo_deterministic_50ep_baseline_0_to_8": {
+    "source_file": "results/canonical_n6.json",
+    "per_seed_means": [
+      3171.07,
+      3374.26,
+      4339.2,
+      4019.65,
+      3670.82,
+      3038.51,
+      4014.47,
+      3750.93,
+      3770.2
+    ],
+    "mean_of_seed_means": 3683.23,
+    "sd_across_seed_means": 424.12,
+    "seed_median": 3750.93,
+    "seed_iqr": 640.21
+  },
+  "statistical_comparison_vs_rppo": {
+    "k2_vs_rppo": {
+      "positive_seeds": "9/9",
+      "wilcoxon_W": 45.0,
+      "p_value_one_sided": 0.001953125,
+      "p_value_two_sided": 0.00390625,
+      "mann_whitney_U": 81.0,
+      "mann_whitney_p_one_sided": 2.0568e-05,
+      "mann_whitney_p_two_sided": 4.1135e-05,
+      "cliffs_delta": 1.0
+    },
+    "k4_vs_rppo": {
+      "positive_seeds": "9/9",
+      "wilcoxon_W": 45.0,
+      "p_value_one_sided": 0.001953125,
+      "p_value_two_sided": 0.00390625,
+      "mann_whitney_U_rollout": 81.0,
+      "mann_whitney_U_deterministic": 80.0
+    }
+  },
+  "conclusion": "Observation stacking (memory without recurrence) maintains high and stable returns across k in {2, 4} under both training rollout ep_rew_mean (4293.3 and 4145.6 vs 2784.4) and 50-episode deterministic evaluation (4540.6 and 4466.9 vs 3683.2), outperforming Recurrent PPO across 9/9 seeds on both metrics (Wilcoxon W+ = 45.0, one-sided p = 0.0020, two-sided p = 0.0039).",
+  "statistical_comparison_vs_mlpppo": {
+    "mlp_baseline_seeds_0_to_8": {
+      "n": 9,
+      "mean": 4300.83,
+      "sd": 498.22,
+      "median": 4468.96,
+      "iqr": 34.01,
+      "values": [
+        4438.72,
+        4509.78,
+        2994.63,
+        4448.08,
+        4274.32,
+        4628.9,
+        4468.96,
+        4472.73,
+        4471.35
+      ]
+    },
+    "mlp_baseline_seeds_0_to_9": {
+      "n": 10,
+      "mean": 4340.2,
+      "sd": 485.94,
+      "median": 4470.15,
+      "iqr": 59.46,
+      "values": [
+        4438.72,
+        4509.78,
+        2994.63,
+        4448.08,
+        4274.32,
+        4628.9,
+        4468.96,
+        4472.73,
+        4471.35,
+        4694.52
+      ]
+    },
+    "k2_vs_mlp_9seeds": {
+      "positive_seeds": "6/9",
+      "mean_diff": 239.78,
+      "median_diff": 65.57,
+      "sd_ratio": 4.44,
+      "wilcoxon_W_plus": 41.0,
+      "wilcoxon_p_two_sided": 0.02734375,
+      "mann_whitney_U_9seeds": 56.0,
+      "mann_whitney_p_two_sided_9seeds": 0.1903,
+      "cliffs_delta_9seeds": 0.383,
+      "mann_whitney_U_10seeds": 56.0,
+      "mann_whitney_p_two_sided_10seeds": 0.4002,
+      "cliffs_delta_10seeds": 0.244
+    },
+    "k4_vs_mlp_9seeds": {
+      "positive_seeds": "4/9",
+      "mean_diff": 166.04,
+      "median_diff": 4.59,
+      "sd_ratio": 3.93,
+      "wilcoxon_W_plus": 27.0,
+      "wilcoxon_p_two_sided": 0.65234375,
+      "mann_whitney_U_9seeds": 46.0,
+      "mann_whitney_p_two_sided_9seeds": 0.6665,
+      "cliffs_delta_9seeds": 0.136,
+      "mann_whitney_U_10seeds": 46.0,
+      "mann_whitney_p_two_sided_10seeds": 0.9682,
+      "cliffs_delta_10seeds": 0.022
+    }
+  }
+}

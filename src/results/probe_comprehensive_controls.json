@@ -1,0 +1,71 @@
+{
+  "mlp_depth_control": {
+    "0.05": {
+      "r2_mlp_hidden_mean": 0.617502826392547,
+      "r2_mlp_hidden_sd": 0.20686981441361652,
+      "mse_mlp_hidden_mean": 0.004365153366234153,
+      "r2_obs_mean": 0.5058371962613321,
+      "r2_obs_sd": 0.24046251207107,
+      "margin_over_obs": 0.11166563013121493,
+      "n_seeds": 10
+    },
+    "0.15": {
+      "r2_mlp_hidden_mean": 0.6705498848202452,
+      "r2_mlp_hidden_sd": 0.048812698716278816,
+      "mse_mlp_hidden_mean": 0.005787326744757593,
+      "r2_obs_mean": 0.5300297282392566,
+      "r2_obs_sd": 0.07688863957858595,
+      "margin_over_obs": 0.14052015658098868,
+      "n_seeds": 10
+    },
+    "0.30": {
+      "r2_mlp_hidden_mean": 0.592846356096829,
+      "r2_mlp_hidden_sd": 0.08767895858103114,
+      "mse_mlp_hidden_mean": 0.007104589836671948,
+      "r2_obs_mean": 0.44782373018596255,
+      "r2_obs_sd": 0.09184230975865254,
+      "margin_over_obs": 0.14502262591086648,
+      "n_seeds": 10
+    },
+    "0.45": {
+      "r2_mlp_hidden_mean": 0.5497416027335515,
+      "r2_mlp_hidden_sd": 0.06745365859977441,
+      "mse_mlp_hidden_mean": 0.006567225698381663,
+      "r2_obs_mean": 0.3888766928029519,
+      "r2_obs_sd": 0.08931264127181392,
+      "margin_over_obs": 0.1608649099305996,
+      "n_seeds": 10
+    }
+  },
+  "trained_per_fp_control": {
+    "0.05": {
+      "r2_mean": 0.8048260695639902,
+      "r2_sd": 0.11466303599579467,
+      "mse_mean": 0.005914385407231748,
+      "n_seeds": 10
+    },
+    "0.15": {
+      "r2_mean": 0.713725432978703,
+      "r2_sd": 0.13058529479446093,
+      "mse_mean": 0.008018643129616976,
+      "n_seeds": 10
+    },
+    "0.30": {
+      "r2_mean": 0.6421303503275902,
+      "r2_sd": 0.12660858222928642,
+      "mse_mean": 0.011439588805660605,
+      "n_seeds": 10
+    },
+    "0.45": {
+      "r2_mean": 0.5947996642700396,
+      "r2_sd": 0.1292059597817859,
+      "mse_mean": 0.012735228426754475,
+      "n_seeds": 10
+    }
+  },
+  "noise_vs_shift_analysis": {
+    "interpretation": "R2 at p_FP=0.05 (out-of-distribution shift of 0.10) is strictly higher than at in-distribution p_FP=0.15, confirming that probe decodability tracks intrinsic sensor noise level rather than nominal distribution shift distance.",
+    "r2_005": 0.8048260695639902,
+    "r2_015": 0.713725432978703
+  }
+}
